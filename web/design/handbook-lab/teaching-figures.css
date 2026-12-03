@@ -98,7 +98,7 @@
   padding: clamp(12px, 3vw, 24px); border: 1px solid var(--ink);
   background: var(--panel); color: var(--ink);
 }
-.figure-dialog::backdrop { background: #292927a8; }
+.figure-dialog::backdrop { background: #0f172aa8; }
 .figure-dialog .dialog-top { align-items: start; flex-wrap: wrap; }
 .figure-dialog .dialog-top h2 { flex: 1 1 240px; font-size: 1.75rem; }
 .figure-dialog p { font-size: .9375rem; }

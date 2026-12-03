@@ -7,12 +7,14 @@ Browser verification scope and historical QA records live in
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-04
+
 ### Changed
 
-- Keep the README focused on current use, verification and publishing; consolidate
-  package history here and move detailed QA narratives to the test documentation.
-- Check package/changelog consistency in the normal build, with a standalone
-  release check and regression cases for stale or duplicated entries.
+- Rebranded the handbook as **Linux & DBA Field Notes** across entry pages, navigation headers, titles, and metadata.
+- Replaced the warm serif palette with a crisp cool-slate technical theme (`#f6f8fa` ground, `#ffffff` surfaces, `#0f172a` ink, `#0f766e` teal accent, sans-serif headings + `Plex Mono`), while retaining the homepage horse photograph and classic serif passage.
+- Removed the experimental `/lab/` runtime, hidden homepage hotspot, and `DB Lab` references from docs and static validation.
+- Replaced the legacy homepage artwork with an inline technical architecture schematic and condensed repetitive compliance boilerplate across chapters while keeping citation anchors and technical commands intact.
 
 ## [0.1.13]
 
